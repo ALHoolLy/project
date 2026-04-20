@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Student
+comment0.text=\r\n\ Student\ class\ representing\ a\ student.\r\n\ Extends\ the\ Person\ class\ and\ adds\ student-specific\ attributes\ and\ methods.\r\n\ Demonstrates\ inheritance\ and\ method\ overriding.\r\n
+comment1.params=name\ id\ course\ grade
+comment1.target=Student(java.lang.String,\ int,\ java.lang.String,\ double)
+comment1.text=\r\n\ Constructor\ to\ initialize\ a\ Student\ object.\r\n\ @param\ name\ The\ name\ of\ the\ student\r\n\ @param\ id\ The\ unique\ ID\ of\ the\ student\r\n\ @param\ course\ The\ course\ the\ student\ is\ enrolled\ in\r\n\ @param\ grade\ The\ grade\ achieved\ by\ the\ student\ (0-100)\r\n
+comment2.params=
+comment2.target=boolean\ isPass()
+comment2.text=\r\n\ Method\ to\ check\ if\ the\ student\ has\ passed.\r\n\ @return\ true\ if\ grade\ is\ 50\ or\ above,\ false\ otherwise\r\n
+comment3.params=
+comment3.target=void\ displayDetails()
+comment3.text=\r\n\ Overridden\ method\ to\ display\ student\ details.\r\n\ Shows\ name,\ ID,\ course,\ grade,\ and\ pass/fail\ status.\r\n
+numComments=4

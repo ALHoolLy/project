@@ -1,0 +1,16 @@
+#BlueJ class context
+comment0.target=Person
+comment0.text=\r\n\ Abstract\ base\ class\ representing\ a\ person\ in\ the\ system.\r\n\ This\ class\ serves\ as\ the\ parent\ class\ for\ Student.\r\n\ Demonstrates\ the\ OOP\ concepts\ of\ abstraction\ and\ inheritance.\r\n
+comment1.params=name\ id
+comment1.target=Person(java.lang.String,\ int)
+comment1.text=\r\n\ Constructor\ to\ initialize\ a\ Person\ object.\r\n\ @param\ name\ The\ name\ of\ the\ person\r\n\ @param\ id\ The\ unique\ ID\ of\ the\ person\r\n
+comment2.params=
+comment2.target=java.lang.String\ getName()
+comment2.text=\r\n\ Getter\ method\ for\ name.\r\n\ @return\ The\ name\ of\ the\ person\r\n
+comment3.params=
+comment3.target=int\ getId()
+comment3.text=\r\n\ Getter\ method\ for\ ID.\r\n\ @return\ The\ ID\ of\ the\ person\r\n
+comment4.params=
+comment4.target=void\ displayDetails()
+comment4.text=\r\n\ Abstract\ method\ to\ display\ details\ of\ the\ person.\r\n\ Must\ be\ implemented\ by\ all\ subclasses.\r\n\ This\ demonstrates\ polymorphism\ -\ each\ subclass\ will\ have\ different\ implementation.\r\n
+numComments=5

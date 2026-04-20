@@ -1,0 +1,22 @@
+#BlueJ class context
+comment0.target=StudentManagementSystem
+comment0.text=\r\n\ Main\ class\ for\ the\ Student\ Management\ System.\r\n\ This\ class\ provides\ a\ console-based\ menu\ interface\ to\ manage\ students.\r\n\ Demonstrates\ polymorphism\ by\ storing\ different\ types\ of\ Person\ objects\ in\ a\ single\ list.\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment1.text=\r\n\ Main\ method\ entry\ point\ of\ the\ program.\r\n\ Initializes\ sample\ courses\ and\ starts\ the\ menu\ loop.\r\n
+comment2.params=
+comment2.target=void\ initializeCourses()
+comment2.text=\r\n\ Initialize\ the\ list\ of\ available\ courses.\r\n\ Adds\ at\ least\ 4\ sample\ courses\ as\ required\ by\ the\ project\ specification.\r\n
+comment3.params=
+comment3.target=void\ showMenu()
+comment3.text=\r\n\ Display\ the\ main\ menu\ and\ handle\ user\ choices.\r\n\ Continues\ looping\ until\ user\ selects\ Exit\ option.\r\n
+comment4.params=
+comment4.target=void\ addStudent()
+comment4.text=\r\n\ Add\ a\ new\ student\ to\ the\ system.\r\n\ Prompts\ for\ name,\ ID,\ course\ selection,\ and\ grade\ with\ validation.\r\n
+comment5.params=
+comment5.target=void\ displayAllRecords()
+comment5.text=\r\n\ Display\ all\ records\ in\ the\ system.\r\n\ Demonstrates\ polymorphism\ by\ calling\ displayDetails()\ on\ different\ object\ types.\r\n
+comment6.params=
+comment6.target=int\ getValidId()
+comment6.text=\r\n\ Get\ a\ valid\ ID\ from\ user\ input\ with\ duplicate\ checking.\r\n\ @return\ The\ validated\ ID,\ or\ -1\ if\ validation\ fails\r\n
+numComments=7
